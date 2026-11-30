@@ -1,0 +1,17 @@
+{
+  "id": "rustomjee-vanaha",
+  "name": "Rustomjee Vanaha",
+  "developer": "Rustomjee",
+  "area": "Vaishnodevi, Ahmedabad",
+  "kind": ["tenements", "towers", "bungalows"],
+  "nameConfidence": "medium",
+  "verification": "Name/developer recalled from public sources; not verified against an official brochure. Coordinate is area-level (OpenStreetMap), precision='area'. Confirm before any real-world decision.",
+  "geoHint": { "query": "Vaishnodevi, Ahmedabad, India", "fallback": { "lat": 23.1361229, "lon": 72.5426754 } },
+  "siteGuess": { "lat": 23.13612, "lon": 72.54268, "heightM": 12, "note": "Area center, not exact parcel." },
+  "officialBrochurePdf": null,
+  "currency": "INR",
+  "country": "India",
+  "state": "Gujarat",
+  "city": "Ahmedabad",
+  "notes": ["Vaishnodevi corridor near SG Highway.", "Real OSM territory is pulled live for roads/buildings/natural features."]
+}

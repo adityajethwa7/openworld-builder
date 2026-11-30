@@ -1,0 +1,18 @@
+{
+  "note": "Seed list. Names/developers recalled from public knowledge; NOT independently verified. Discovery + geocoding runs live against OpenStreetMap. 'kind' describes typical offering (buildings / tenements / bungalows / plots). Verify with official brochure before any real decision.",
+  "region": {
+    "name": "Greater Ahmedabad",
+    "center": { "lat": 23.0225, "lon": 72.5714 },
+    "radiusKm": 35,
+    "corridors": ["SP Ring Road", "SG Highway", "Bopal", "Shela", "Thaltej", "Vaishnodevi", "Gandhinagar", "Shantigram", "Kalol", "Motera", "Chandkheda", "Gota", "Vatva", "Naroda", "Vastral"]
+  },
+  "projects": [
+    { "id": "adani-the-urban-park", "name": "Adani The Urban Park", "developer": "Adani Realty", "area": "Shantigram, Gandhinagar", "kind": ["tenements", "towers"], "nameConfidence": "medium" },
+    { "id": "kalpataru-the-lullaby", "name": "Kalpataru The Lullaby", "developer": "Kalpataru", "area": "Shela, Ahmedabad", "kind": ["tenements", "towers"], "nameConfidence": "medium" },
+    { "id": "kalpataru-ardour", "name": "Kalpataru Ardour", "developer": "Kalpataru", "area": "SP Ring Road, Ahmedabad", "kind": ["tenements", "towers"], "nameConfidence": "medium" },
+    { "id": "rustomjee-vanaha", "name": "Rustomjee Vanaha", "developer": "Rustomjee", "area": "Vaishnodevi, Ahmedabad", "kind": ["tenements", "towers", "bungalows"], "nameConfidence": "medium" },
+    { "id": "piramal-vaikunth", "name": "Piramal Vaikunth", "developer": "Piramal Realty", "area": "Shela, Ahmedabad", "kind": ["tenements", "towers"], "nameConfidence": "low" },
+    { "id": "godrej-vikramaditya", "name": "Godrej Vikramaditya", "developer": "Godrej Properties", "area": "SP Ring Road, Ahmedabad", "kind": ["tenements", "towers", "villas"], "nameConfidence": "low" },
+    { "id": "shantigram-township", "name": "Adani Shantigram", "developer": "Adani Group", "area": "Shantigram, Gandhinagar", "kind": ["plots", "tenements", "bungalows", "township"], "nameConfidence": "medium" }
+  ]
+}

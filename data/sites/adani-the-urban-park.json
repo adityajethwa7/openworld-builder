@@ -1,0 +1,17 @@
+{
+  "id": "adani-the-urban-park",
+  "name": "Adani The Urban Park",
+  "developer": "Adani Realty",
+  "area": "Shantigram, Gandhinagar",
+  "kind": ["tenements", "towers", "township"],
+  "nameConfidence": "medium",
+  "verification": "Name/developer recalled from public sources; not verified against an official brochure. Coordinate is area-level (OpenStreetMap), precision='area'. Confirm before any real-world decision.",
+  "geoHint": { "query": "Shantigram, Gandhinagar, India", "fallback": { "lat": 23.1660399, "lon": 72.5366577 } },
+  "siteGuess": { "lat": 23.16604, "lon": 72.53666, "heightM": 12, "note": "Area center, not exact parcel." },
+  "officialBrochurePdf": null,
+  "currency": "INR",
+  "country": "India",
+  "state": "Gujarat",
+  "city": "Gandhinagar",
+  "notes": ["Part of Adani Shantigram township area.", "Real OSM territory is pulled live for roads/buildings/natural features."]
+}

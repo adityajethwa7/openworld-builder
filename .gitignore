@@ -1,0 +1,7 @@
+node_modules/
+dist/
+data/research/
+public/brochures/
+.opencode/
+*.log
+.DS_Store

@@ -1,0 +1,85 @@
+{
+  "title": "Kalpataru Ardour — Generated Summary",
+  "honesty": "Generated from available data. NOT an official developer brochure. Verify everything.",
+  "site": {
+    "id": "kalpataru-ardour",
+    "name": "Kalpataru Ardour",
+    "developer": "Kalpataru",
+    "area": "SP Ring Road, Ahmedabad",
+    "kind": [
+      "tenements",
+      "towers"
+    ],
+    "nameConfidence": "medium",
+    "verification": "Name/developer recalled from public sources; not verified against an official brochure. Coordinate is area-level (OpenStreetMap), precision='area'. Confirm before any real-world decision.",
+    "geoHint": {
+      "query": "SP Ring Road, Ahmedabad, India",
+      "fallback": {
+        "lat": 23.026929,
+        "lon": 72.476634
+      }
+    },
+    "siteGuess": {
+      "lat": 23.02693,
+      "lon": 72.47663,
+      "heightM": 12,
+      "note": "Area center, not exact parcel."
+    },
+    "officialBrochurePdf": null,
+    "currency": "INR",
+    "country": "India",
+    "state": "Gujarat",
+    "city": "Ahmedabad",
+    "notes": [
+      "South-West Ring Road corridor.",
+      "Real OSM territory is pulled live for roads/buildings/natural features."
+    ]
+  },
+  "kind": [
+    "tenements",
+    "towers"
+  ],
+  "geo": {
+    "lat": 23.026929,
+    "lon": 72.476634,
+    "heightM": 12,
+    "precision": "area",
+    "osmDisplayName": "Vakil Saheb Flyover, Ghatlodiya Taluka, Ahmedabad, Gujarat, 380058, India",
+    "osmId": 732208270
+  },
+  "buildings": {
+    "blocks": 3,
+    "bungalows": 0,
+    "totalUnitsApprox": 140
+  },
+  "unitMix": [
+    "2 BHK",
+    "3 BHK",
+    "4 BHK"
+  ],
+  "amenities": [
+    "Clubhouse",
+    "Swimming Pool",
+    "Gymnasium",
+    "Kids Play Area",
+    "Landscaped Garden",
+    "24x7 Security",
+    "CCTV",
+    "Parking",
+    "Power Backup",
+    "Community Hall",
+    "Jogging Track",
+    "Yoga Deck",
+    "Community Centre",
+    "Hospital",
+    "Bus Station",
+    "Car Wash",
+    "Restaurant",
+    "Bank",
+    "Fuel",
+    "Clinic",
+    "Fast Food"
+  ],
+  "officialBrochure": "none-found",
+  "extractionSummary": "No official brochure parsed. Amenities/building data are recalled + generated; verify against an official brochure."
+}

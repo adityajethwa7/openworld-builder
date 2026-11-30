@@ -1,0 +1,80 @@
+{
+  "title": "Adani The Urban Park — Generated Summary",
+  "honesty": "Generated from available data. NOT an official developer brochure. Verify everything.",
+  "site": {
+    "id": "adani-the-urban-park",
+    "name": "Adani The Urban Park",
+    "developer": "Adani Realty",
+    "area": "Shantigram, Gandhinagar",
+    "kind": [
+      "tenements",
+      "towers",
+      "township"
+    ],
+    "nameConfidence": "medium",
+    "verification": "Name/developer recalled from public sources; not verified against an official brochure. Coordinate is area-level (OpenStreetMap), precision='area'. Confirm before any real-world decision.",
+    "geoHint": {
+      "query": "Shantigram, Gandhinagar, India",
+      "fallback": {
+        "lat": 23.1660399,
+        "lon": 72.5366577
+      }
+    },
+    "siteGuess": {
+      "lat": 23.16604,
+      "lon": 72.53666,
+      "heightM": 12,
+      "note": "Area center, not exact parcel."
+    },
+    "officialBrochurePdf": null,
+    "currency": "INR",
+    "country": "India",
+    "state": "Gujarat",
+    "city": "Gandhinagar",
+    "notes": [
+      "Part of Adani Shantigram township area.",
+      "Real OSM territory is pulled live for roads/buildings/natural features."
+    ]
+  },
+  "kind": [
+    "tenements",
+    "towers",
+    "township"
+  ],
+  "geo": {
+    "lat": 23.1660399,
+    "lon": 72.5366577,
+    "heightM": 12,
+    "precision": "area",
+    "osmDisplayName": "Water Lily, Shantigram, Gandhinagar Taluka, Gandhinagar, Gujarat, 382421, India",
+    "osmId": 454856460
+  },
+  "buildings": {
+    "blocks": 3,
+    "bungalows": 0,
+    "totalUnitsApprox": 140
+  },
+  "unitMix": [
+    "2 BHK",
+    "3 BHK",
+    "4 BHK"
+  ],
+  "amenities": [
+    "Clubhouse",
+    "Swimming Pool",
+    "Gymnasium",
+    "Kids Play Area",
+    "Landscaped Garden",
+    "24x7 Security",
+    "CCTV",
+    "Parking",
+    "Power Backup",
+    "Community Hall",
+    "Jogging Track",
+    "Yoga Deck",
+    "Toilets",
+    "Restaurant"
+  ],
+  "officialBrochure": "none-found",
+  "extractionSummary": "No official brochure parsed. Amenities/building data are recalled + generated; verify against an official brochure."
+}

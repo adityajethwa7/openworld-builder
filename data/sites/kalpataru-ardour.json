@@ -1,0 +1,17 @@
+{
+  "id": "kalpataru-ardour",
+  "name": "Kalpataru Ardour",
+  "developer": "Kalpataru",
+  "area": "SP Ring Road, Ahmedabad",
+  "kind": ["tenements", "towers"],
+  "nameConfidence": "medium",
+  "verification": "Name/developer recalled from public sources; not verified against an official brochure. Coordinate is area-level (OpenStreetMap), precision='area'. Confirm before any real-world decision.",
+  "geoHint": { "query": "SP Ring Road, Ahmedabad, India", "fallback": { "lat": 23.026929, "lon": 72.476634 } },
+  "siteGuess": { "lat": 23.02693, "lon": 72.47663, "heightM": 12, "note": "Area center, not exact parcel." },
+  "officialBrochurePdf": null,
+  "currency": "INR",
+  "country": "India",
+  "state": "Gujarat",
+  "city": "Ahmedabad",
+  "notes": ["South-West Ring Road corridor.", "Real OSM territory is pulled live for roads/buildings/natural features."]
+}

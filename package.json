@@ -1,0 +1,27 @@
+{
+  "name": "default-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "discover": "node scripts/discover.mjs",
+    "world": "node agents/orchestrator.mjs",
+    "worlds": "node agents/orchestrator.mjs && npm run sync-worlds",
+    "sync-worlds": "node scripts/sync-worlds.mjs",
+    "extract": "node scripts/extract-brochure.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pdfjs-dist": "^4.10.38",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.21"
+  },
+  "type": "module"
+}
