@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-30T11:21:31.431Z",
+  "generatedAt": "2026-11-30T11:36:39.491Z",
   "site": {
     "id": "rustomjee-vanaha",
     "name": "Rustomjee Vanaha",
@@ -6508,84 +6508,883 @@
         "name": "Rustomjee Vanaha Block A",
         "kind": "tenement-tower",
         "center": {
-          "x": -52,
-          "z": -52
+          "x": -50,
+          "z": -50
         },
         "footprint": {
-          "w": 46,
-          "d": 46
+          "w": 18.76,
+          "d": 13.57
         },
         "floors": 11,
         "floorHeight": 3,
         "heightM": 33,
-        "unitsPerFloor": 4,
-        "totalUnits": 44,
+        "unitsPerFloor": 2,
+        "totalUnits": 22,
         "facade": "concrete",
         "roof": "flat-parapet",
+        "bhk": "2 BHK",
+        "bedroomsPerUnit": 2,
+        "bathsPerUnit": 2,
+        "unitPlan": {
+          "bhk": "2 BHK",
+          "bedrooms": 2,
+          "baths": 2,
+          "unitBoxFt": {
+            "w": 28,
+            "d": 36
+          },
+          "unitBoxM": {
+            "w": 8.53,
+            "d": 10.97
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 15,
+              "h": 13,
+              "sqft": 195,
+              "sqm": 18.12
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 15,
+              "y": 0,
+              "w": 8,
+              "h": 9,
+              "sqft": 72,
+              "sqm": 6.69
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 15,
+              "y": 9,
+              "w": 8,
+              "h": 4,
+              "sqft": 32,
+              "sqm": 2.97
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 23,
+              "y": 0,
+              "w": 5,
+              "h": 8,
+              "sqft": 40,
+              "sqm": 3.72
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 23,
+              "y": 8,
+              "w": 5,
+              "h": 5,
+              "sqft": 25,
+              "sqm": 2.32
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 13,
+              "w": 11,
+              "h": 23,
+              "sqft": 253,
+              "sqm": 23.5
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 11,
+              "y": 13,
+              "w": 12,
+              "h": 23,
+              "sqft": 276,
+              "sqm": 25.64
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 23,
+              "y": 13,
+              "w": 5,
+              "h": 8,
+              "sqft": 40,
+              "sqm": 3.72
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 23,
+              "y": 21,
+              "w": 5,
+              "h": 15,
+              "sqft": 75,
+              "sqm": 6.97
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 9,
+            "h": 5,
+            "sqft": 45
+          },
+          "carpetSqFt": 1008,
+          "carpetSqM": 93.65,
+          "envelopeSqFt": 1008,
+          "saleableSqFt": 1008,
+          "superBuiltUpSqFt": 1260,
+          "superBuiltUpSqM": 117.06,
+          "balconySqFt": 45,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "unitsOnFloor": [
+          {
+            "unitId": "F-01",
+            "bhk": "2 BHK",
+            "carpetSqFt": 1008,
+            "carpetSqM": 93.65,
+            "superBuiltUpSqFt": 1260,
+            "offsetX": -8.63,
+            "offsetZ": 0,
+            "facing": "north",
+            "unitBoxM": {
+              "w": 8.53,
+              "d": 10.97
+            }
+          },
+          {
+            "unitId": "F-02",
+            "bhk": "2 BHK",
+            "carpetSqFt": 1008,
+            "carpetSqM": 93.65,
+            "superBuiltUpSqFt": 1260,
+            "offsetX": 0.1,
+            "offsetZ": 0,
+            "facing": "south",
+            "unitBoxM": {
+              "w": 8.53,
+              "d": 10.97
+            }
+          }
+        ],
+        "sampleUnit": {
+          "unitId": "F-01",
+          "bhk": "2 BHK",
+          "carpetSqFt": 1008,
+          "carpetSqM": 93.65,
+          "superBuiltUpSqFt": 1260,
+          "offsetX": -8.63,
+          "offsetZ": 0,
+          "facing": "north",
+          "unitBoxM": {
+            "w": 8.53,
+            "d": 10.97
+          }
+        },
+        "carpetSqFtPerUnit": 1008,
+        "carpetSqMPerUnit": 93.65,
+        "superBuiltUpSqFtPerUnit": 1260,
+        "totalCarpetSqFt": 22176,
+        "totalCarpetSqM": 2060,
         "unitMix": [
-          "2 BHK",
-          "3 BHK",
-          "3 BHK",
-          "4 BHK"
-        ]
+          "2 BHK"
+        ],
+        "followsPlan": true,
+        "planVerified": true
       },
       {
         "id": "block-2",
         "name": "Rustomjee Vanaha Block B",
         "kind": "tenement-tower",
         "center": {
-          "x": 20,
-          "z": -52
+          "x": 8,
+          "z": -50
         },
         "footprint": {
-          "w": 46,
-          "d": 46
+          "w": 21.82,
+          "d": 16.32
         },
         "floors": 12,
         "floorHeight": 3,
         "heightM": 36,
-        "unitsPerFloor": 4,
-        "totalUnits": 48,
+        "unitsPerFloor": 2,
+        "totalUnits": 24,
         "facade": "brick",
         "roof": "flat-parapet",
+        "bhk": "3 BHK",
+        "bedroomsPerUnit": 3,
+        "bathsPerUnit": 3,
+        "unitPlan": {
+          "bhk": "3 BHK",
+          "bedrooms": 3,
+          "baths": 3,
+          "unitBoxFt": {
+            "w": 33,
+            "d": 45
+          },
+          "unitBoxM": {
+            "w": 10.06,
+            "d": 13.72
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 18,
+              "h": 16,
+              "sqft": 288,
+              "sqm": 26.76
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 18,
+              "y": 0,
+              "w": 9,
+              "h": 12,
+              "sqft": 108,
+              "sqm": 10.03
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 18,
+              "y": 12,
+              "w": 9,
+              "h": 4,
+              "sqft": 36,
+              "sqm": 3.34
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 27,
+              "y": 0,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 27,
+              "y": 8,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 16,
+              "w": 9,
+              "h": 29,
+              "sqft": 261,
+              "sqm": 24.25
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 9,
+              "y": 16,
+              "w": 9,
+              "h": 29,
+              "sqft": 261,
+              "sqm": 24.25
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 18,
+              "y": 16,
+              "w": 10,
+              "h": 29,
+              "sqft": 290,
+              "sqm": 26.94
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 28,
+              "y": 16,
+              "w": 5,
+              "h": 8,
+              "sqft": 40,
+              "sqm": 3.72
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 28,
+              "y": 24,
+              "w": 5,
+              "h": 8,
+              "sqft": 40,
+              "sqm": 3.72
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 28,
+              "y": 32,
+              "w": 5,
+              "h": 13,
+              "sqft": 65,
+              "sqm": 6.04
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 11,
+            "h": 5,
+            "sqft": 55
+          },
+          "carpetSqFt": 1485,
+          "carpetSqM": 137.96,
+          "envelopeSqFt": 1485,
+          "saleableSqFt": 1485,
+          "superBuiltUpSqFt": 1856.3,
+          "superBuiltUpSqM": 172.45,
+          "balconySqFt": 55,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "unitsOnFloor": [
+          {
+            "unitId": "F-01",
+            "bhk": "3 BHK",
+            "carpetSqFt": 1485,
+            "carpetSqM": 137.96,
+            "superBuiltUpSqFt": 1856.3,
+            "offsetX": -10.16,
+            "offsetZ": 0,
+            "facing": "north",
+            "unitBoxM": {
+              "w": 10.06,
+              "d": 13.72
+            }
+          },
+          {
+            "unitId": "F-02",
+            "bhk": "3 BHK",
+            "carpetSqFt": 1485,
+            "carpetSqM": 137.96,
+            "superBuiltUpSqFt": 1856.3,
+            "offsetX": 0.1,
+            "offsetZ": 0,
+            "facing": "south",
+            "unitBoxM": {
+              "w": 10.06,
+              "d": 13.72
+            }
+          }
+        ],
+        "sampleUnit": {
+          "unitId": "F-01",
+          "bhk": "3 BHK",
+          "carpetSqFt": 1485,
+          "carpetSqM": 137.96,
+          "superBuiltUpSqFt": 1856.3,
+          "offsetX": -10.16,
+          "offsetZ": 0,
+          "facing": "north",
+          "unitBoxM": {
+            "w": 10.06,
+            "d": 13.72
+          }
+        },
+        "carpetSqFtPerUnit": 1485,
+        "carpetSqMPerUnit": 137.96,
+        "superBuiltUpSqFtPerUnit": 1856.3,
+        "totalCarpetSqFt": 35640,
+        "totalCarpetSqM": 3311,
         "unitMix": [
-          "2 BHK",
-          "3 BHK",
-          "3 BHK",
-          "4 BHK"
-        ]
+          "3 BHK"
+        ],
+        "followsPlan": true,
+        "planVerified": true
       },
       {
         "id": "block-3",
         "name": "Rustomjee Vanaha Block C",
         "kind": "tenement-tower",
         "center": {
-          "x": -52,
-          "z": 20
+          "x": -50,
+          "z": 8
         },
         "footprint": {
-          "w": 46,
-          "d": 46
+          "w": 21.82,
+          "d": 16.32
         },
         "floors": 12,
         "floorHeight": 3,
         "heightM": 36,
-        "unitsPerFloor": 4,
-        "totalUnits": 48,
+        "unitsPerFloor": 2,
+        "totalUnits": 24,
         "facade": "stone",
         "roof": "flat-parapet",
+        "bhk": "3 BHK",
+        "bedroomsPerUnit": 3,
+        "bathsPerUnit": 3,
+        "unitPlan": {
+          "bhk": "3 BHK",
+          "bedrooms": 3,
+          "baths": 3,
+          "unitBoxFt": {
+            "w": 33,
+            "d": 45
+          },
+          "unitBoxM": {
+            "w": 10.06,
+            "d": 13.72
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 18,
+              "h": 16,
+              "sqft": 288,
+              "sqm": 26.76
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 18,
+              "y": 0,
+              "w": 9,
+              "h": 12,
+              "sqft": 108,
+              "sqm": 10.03
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 18,
+              "y": 12,
+              "w": 9,
+              "h": 4,
+              "sqft": 36,
+              "sqm": 3.34
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 27,
+              "y": 0,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 27,
+              "y": 8,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 16,
+              "w": 9,
+              "h": 29,
+              "sqft": 261,
+              "sqm": 24.25
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 9,
+              "y": 16,
+              "w": 9,
+              "h": 29,
+              "sqft": 261,
+              "sqm": 24.25
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 18,
+              "y": 16,
+              "w": 10,
+              "h": 29,
+              "sqft": 290,
+              "sqm": 26.94
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 28,
+              "y": 16,
+              "w": 5,
+              "h": 8,
+              "sqft": 40,
+              "sqm": 3.72
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 28,
+              "y": 24,
+              "w": 5,
+              "h": 8,
+              "sqft": 40,
+              "sqm": 3.72
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 28,
+              "y": 32,
+              "w": 5,
+              "h": 13,
+              "sqft": 65,
+              "sqm": 6.04
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 11,
+            "h": 5,
+            "sqft": 55
+          },
+          "carpetSqFt": 1485,
+          "carpetSqM": 137.96,
+          "envelopeSqFt": 1485,
+          "saleableSqFt": 1485,
+          "superBuiltUpSqFt": 1856.3,
+          "superBuiltUpSqM": 172.45,
+          "balconySqFt": 55,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "unitsOnFloor": [
+          {
+            "unitId": "F-01",
+            "bhk": "3 BHK",
+            "carpetSqFt": 1485,
+            "carpetSqM": 137.96,
+            "superBuiltUpSqFt": 1856.3,
+            "offsetX": -10.16,
+            "offsetZ": 0,
+            "facing": "north",
+            "unitBoxM": {
+              "w": 10.06,
+              "d": 13.72
+            }
+          },
+          {
+            "unitId": "F-02",
+            "bhk": "3 BHK",
+            "carpetSqFt": 1485,
+            "carpetSqM": 137.96,
+            "superBuiltUpSqFt": 1856.3,
+            "offsetX": 0.1,
+            "offsetZ": 0,
+            "facing": "south",
+            "unitBoxM": {
+              "w": 10.06,
+              "d": 13.72
+            }
+          }
+        ],
+        "sampleUnit": {
+          "unitId": "F-01",
+          "bhk": "3 BHK",
+          "carpetSqFt": 1485,
+          "carpetSqM": 137.96,
+          "superBuiltUpSqFt": 1856.3,
+          "offsetX": -10.16,
+          "offsetZ": 0,
+          "facing": "north",
+          "unitBoxM": {
+            "w": 10.06,
+            "d": 13.72
+          }
+        },
+        "carpetSqFtPerUnit": 1485,
+        "carpetSqMPerUnit": 137.96,
+        "superBuiltUpSqFtPerUnit": 1856.3,
+        "totalCarpetSqFt": 35640,
+        "totalCarpetSqM": 3311,
         "unitMix": [
-          "2 BHK",
-          "3 BHK",
-          "3 BHK",
+          "3 BHK"
+        ],
+        "followsPlan": true,
+        "planVerified": true
+      },
+      {
+        "id": "block-4",
+        "name": "Rustomjee Vanaha Block D",
+        "kind": "tenement-tower",
+        "center": {
+          "x": 8,
+          "z": 8
+        },
+        "footprint": {
+          "w": 26.08,
+          "d": 19.36
+        },
+        "floors": 13,
+        "floorHeight": 3,
+        "heightM": 39,
+        "unitsPerFloor": 2,
+        "totalUnits": 26,
+        "facade": "composite",
+        "roof": "flat-parapet",
+        "bhk": "4 BHK",
+        "bedroomsPerUnit": 4,
+        "bathsPerUnit": 4,
+        "unitPlan": {
+          "bhk": "4 BHK",
+          "bedrooms": 4,
+          "baths": 4,
+          "unitBoxFt": {
+            "w": 40,
+            "d": 55
+          },
+          "unitBoxM": {
+            "w": 12.19,
+            "d": 16.76
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 22,
+              "h": 20,
+              "sqft": 440,
+              "sqm": 40.88
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 22,
+              "y": 0,
+              "w": 11,
+              "h": 14,
+              "sqft": 154,
+              "sqm": 14.31
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 22,
+              "y": 14,
+              "w": 11,
+              "h": 6,
+              "sqft": 66,
+              "sqm": 6.13
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 33,
+              "y": 0,
+              "w": 7,
+              "h": 8,
+              "sqft": 56,
+              "sqm": 5.2
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 33,
+              "y": 8,
+              "w": 7,
+              "h": 12,
+              "sqft": 84,
+              "sqm": 7.8
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 8,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 16,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 4",
+              "type": "bedroom",
+              "x": 24,
+              "y": 20,
+              "w": 10,
+              "h": 35,
+              "sqft": 350,
+              "sqm": 32.52
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 34,
+              "y": 20,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 34,
+              "y": 28,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 4",
+              "type": "bath",
+              "x": 34,
+              "y": 36,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 34,
+              "y": 44,
+              "w": 6,
+              "h": 11,
+              "sqft": 66,
+              "sqm": 6.13
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 13,
+            "h": 5,
+            "sqft": 65
+          },
+          "carpetSqFt": 2200,
+          "carpetSqM": 204.39,
+          "envelopeSqFt": 2200,
+          "saleableSqFt": 2200,
+          "superBuiltUpSqFt": 2750,
+          "superBuiltUpSqM": 255.48,
+          "balconySqFt": 65,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "unitsOnFloor": [
+          {
+            "unitId": "F-01",
+            "bhk": "4 BHK",
+            "carpetSqFt": 2200,
+            "carpetSqM": 204.39,
+            "superBuiltUpSqFt": 2750,
+            "offsetX": -12.29,
+            "offsetZ": 0,
+            "facing": "north",
+            "unitBoxM": {
+              "w": 12.19,
+              "d": 16.76
+            }
+          },
+          {
+            "unitId": "F-02",
+            "bhk": "4 BHK",
+            "carpetSqFt": 2200,
+            "carpetSqM": 204.39,
+            "superBuiltUpSqFt": 2750,
+            "offsetX": 0.1,
+            "offsetZ": 0,
+            "facing": "south",
+            "unitBoxM": {
+              "w": 12.19,
+              "d": 16.76
+            }
+          }
+        ],
+        "sampleUnit": {
+          "unitId": "F-01",
+          "bhk": "4 BHK",
+          "carpetSqFt": 2200,
+          "carpetSqM": 204.39,
+          "superBuiltUpSqFt": 2750,
+          "offsetX": -12.29,
+          "offsetZ": 0,
+          "facing": "north",
+          "unitBoxM": {
+            "w": 12.19,
+            "d": 16.76
+          }
+        },
+        "carpetSqFtPerUnit": 2200,
+        "carpetSqMPerUnit": 204.39,
+        "superBuiltUpSqFtPerUnit": 2750,
+        "totalCarpetSqFt": 57200,
+        "totalCarpetSqM": 5314,
+        "unitMix": [
           "4 BHK"
-        ]
+        ],
+        "followsPlan": true,
+        "planVerified": true
       }
     ],
     "bungalows": [
       {
         "id": "plot-1",
         "kind": "bungalow",
+        "bhk": "4 BHK",
         "center": {
           "x": 54,
           "z": 29
@@ -6617,11 +7416,177 @@
             "x": 45,
             "z": 38
           }
-        ]
+        ],
+        "unitPlan": {
+          "bhk": "4 BHK",
+          "bedrooms": 4,
+          "baths": 4,
+          "unitBoxFt": {
+            "w": 40,
+            "d": 55
+          },
+          "unitBoxM": {
+            "w": 12.19,
+            "d": 16.76
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 22,
+              "h": 20,
+              "sqft": 440,
+              "sqm": 40.88
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 22,
+              "y": 0,
+              "w": 11,
+              "h": 14,
+              "sqft": 154,
+              "sqm": 14.31
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 22,
+              "y": 14,
+              "w": 11,
+              "h": 6,
+              "sqft": 66,
+              "sqm": 6.13
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 33,
+              "y": 0,
+              "w": 7,
+              "h": 8,
+              "sqft": 56,
+              "sqm": 5.2
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 33,
+              "y": 8,
+              "w": 7,
+              "h": 12,
+              "sqft": 84,
+              "sqm": 7.8
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 8,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 16,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 4",
+              "type": "bedroom",
+              "x": 24,
+              "y": 20,
+              "w": 10,
+              "h": 35,
+              "sqft": 350,
+              "sqm": 32.52
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 34,
+              "y": 20,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 34,
+              "y": 28,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 4",
+              "type": "bath",
+              "x": 34,
+              "y": 36,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 34,
+              "y": 44,
+              "w": 6,
+              "h": 11,
+              "sqft": 66,
+              "sqm": 6.13
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 13,
+            "h": 5,
+            "sqft": 65
+          },
+          "carpetSqFt": 2200,
+          "carpetSqM": 204.39,
+          "envelopeSqFt": 2200,
+          "saleableSqFt": 2200,
+          "superBuiltUpSqFt": 2750,
+          "superBuiltUpSqM": 255.48,
+          "balconySqFt": 65,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "carpetSqFtPerUnit": 2200,
+        "totalCarpetSqFt": 2200,
+        "followsPlan": true
       },
       {
         "id": "plot-2",
         "kind": "bungalow",
+        "bhk": "4 BHK",
         "center": {
           "x": 76,
           "z": 29
@@ -6653,11 +7618,177 @@
             "x": 67,
             "z": 38
           }
-        ]
+        ],
+        "unitPlan": {
+          "bhk": "4 BHK",
+          "bedrooms": 4,
+          "baths": 4,
+          "unitBoxFt": {
+            "w": 40,
+            "d": 55
+          },
+          "unitBoxM": {
+            "w": 12.19,
+            "d": 16.76
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 22,
+              "h": 20,
+              "sqft": 440,
+              "sqm": 40.88
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 22,
+              "y": 0,
+              "w": 11,
+              "h": 14,
+              "sqft": 154,
+              "sqm": 14.31
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 22,
+              "y": 14,
+              "w": 11,
+              "h": 6,
+              "sqft": 66,
+              "sqm": 6.13
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 33,
+              "y": 0,
+              "w": 7,
+              "h": 8,
+              "sqft": 56,
+              "sqm": 5.2
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 33,
+              "y": 8,
+              "w": 7,
+              "h": 12,
+              "sqft": 84,
+              "sqm": 7.8
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 8,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 16,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 4",
+              "type": "bedroom",
+              "x": 24,
+              "y": 20,
+              "w": 10,
+              "h": 35,
+              "sqft": 350,
+              "sqm": 32.52
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 34,
+              "y": 20,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 34,
+              "y": 28,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 4",
+              "type": "bath",
+              "x": 34,
+              "y": 36,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 34,
+              "y": 44,
+              "w": 6,
+              "h": 11,
+              "sqft": 66,
+              "sqm": 6.13
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 13,
+            "h": 5,
+            "sqft": 65
+          },
+          "carpetSqFt": 2200,
+          "carpetSqM": 204.39,
+          "envelopeSqFt": 2200,
+          "saleableSqFt": 2200,
+          "superBuiltUpSqFt": 2750,
+          "superBuiltUpSqM": 255.48,
+          "balconySqFt": 65,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "carpetSqFtPerUnit": 2200,
+        "totalCarpetSqFt": 2200,
+        "followsPlan": true
       },
       {
         "id": "plot-3",
         "kind": "bungalow",
+        "bhk": "4 BHK",
         "center": {
           "x": 98,
           "z": 29
@@ -6689,11 +7820,177 @@
             "x": 89,
             "z": 38
           }
-        ]
+        ],
+        "unitPlan": {
+          "bhk": "4 BHK",
+          "bedrooms": 4,
+          "baths": 4,
+          "unitBoxFt": {
+            "w": 40,
+            "d": 55
+          },
+          "unitBoxM": {
+            "w": 12.19,
+            "d": 16.76
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 22,
+              "h": 20,
+              "sqft": 440,
+              "sqm": 40.88
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 22,
+              "y": 0,
+              "w": 11,
+              "h": 14,
+              "sqft": 154,
+              "sqm": 14.31
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 22,
+              "y": 14,
+              "w": 11,
+              "h": 6,
+              "sqft": 66,
+              "sqm": 6.13
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 33,
+              "y": 0,
+              "w": 7,
+              "h": 8,
+              "sqft": 56,
+              "sqm": 5.2
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 33,
+              "y": 8,
+              "w": 7,
+              "h": 12,
+              "sqft": 84,
+              "sqm": 7.8
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 8,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 16,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 4",
+              "type": "bedroom",
+              "x": 24,
+              "y": 20,
+              "w": 10,
+              "h": 35,
+              "sqft": 350,
+              "sqm": 32.52
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 34,
+              "y": 20,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 34,
+              "y": 28,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 4",
+              "type": "bath",
+              "x": 34,
+              "y": 36,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 34,
+              "y": 44,
+              "w": 6,
+              "h": 11,
+              "sqft": 66,
+              "sqm": 6.13
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 13,
+            "h": 5,
+            "sqft": 65
+          },
+          "carpetSqFt": 2200,
+          "carpetSqM": 204.39,
+          "envelopeSqFt": 2200,
+          "saleableSqFt": 2200,
+          "superBuiltUpSqFt": 2750,
+          "superBuiltUpSqM": 255.48,
+          "balconySqFt": 65,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "carpetSqFtPerUnit": 2200,
+        "totalCarpetSqFt": 2200,
+        "followsPlan": true
       },
       {
         "id": "plot-4",
         "kind": "bungalow",
+        "bhk": "4 BHK",
         "center": {
           "x": 120,
           "z": 29
@@ -6725,11 +8022,177 @@
             "x": 111,
             "z": 38
           }
-        ]
+        ],
+        "unitPlan": {
+          "bhk": "4 BHK",
+          "bedrooms": 4,
+          "baths": 4,
+          "unitBoxFt": {
+            "w": 40,
+            "d": 55
+          },
+          "unitBoxM": {
+            "w": 12.19,
+            "d": 16.76
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 22,
+              "h": 20,
+              "sqft": 440,
+              "sqm": 40.88
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 22,
+              "y": 0,
+              "w": 11,
+              "h": 14,
+              "sqft": 154,
+              "sqm": 14.31
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 22,
+              "y": 14,
+              "w": 11,
+              "h": 6,
+              "sqft": 66,
+              "sqm": 6.13
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 33,
+              "y": 0,
+              "w": 7,
+              "h": 8,
+              "sqft": 56,
+              "sqm": 5.2
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 33,
+              "y": 8,
+              "w": 7,
+              "h": 12,
+              "sqft": 84,
+              "sqm": 7.8
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 8,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 16,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 4",
+              "type": "bedroom",
+              "x": 24,
+              "y": 20,
+              "w": 10,
+              "h": 35,
+              "sqft": 350,
+              "sqm": 32.52
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 34,
+              "y": 20,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 34,
+              "y": 28,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 4",
+              "type": "bath",
+              "x": 34,
+              "y": 36,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 34,
+              "y": 44,
+              "w": 6,
+              "h": 11,
+              "sqft": 66,
+              "sqm": 6.13
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 13,
+            "h": 5,
+            "sqft": 65
+          },
+          "carpetSqFt": 2200,
+          "carpetSqM": 204.39,
+          "envelopeSqFt": 2200,
+          "saleableSqFt": 2200,
+          "superBuiltUpSqFt": 2750,
+          "superBuiltUpSqM": 255.48,
+          "balconySqFt": 65,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "carpetSqFtPerUnit": 2200,
+        "totalCarpetSqFt": 2200,
+        "followsPlan": true
       },
       {
         "id": "plot-5",
         "kind": "bungalow",
+        "bhk": "4 BHK",
         "center": {
           "x": 54,
           "z": 51
@@ -6761,11 +8224,177 @@
             "x": 45,
             "z": 60
           }
-        ]
+        ],
+        "unitPlan": {
+          "bhk": "4 BHK",
+          "bedrooms": 4,
+          "baths": 4,
+          "unitBoxFt": {
+            "w": 40,
+            "d": 55
+          },
+          "unitBoxM": {
+            "w": 12.19,
+            "d": 16.76
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 22,
+              "h": 20,
+              "sqft": 440,
+              "sqm": 40.88
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 22,
+              "y": 0,
+              "w": 11,
+              "h": 14,
+              "sqft": 154,
+              "sqm": 14.31
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 22,
+              "y": 14,
+              "w": 11,
+              "h": 6,
+              "sqft": 66,
+              "sqm": 6.13
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 33,
+              "y": 0,
+              "w": 7,
+              "h": 8,
+              "sqft": 56,
+              "sqm": 5.2
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 33,
+              "y": 8,
+              "w": 7,
+              "h": 12,
+              "sqft": 84,
+              "sqm": 7.8
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 8,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 16,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 4",
+              "type": "bedroom",
+              "x": 24,
+              "y": 20,
+              "w": 10,
+              "h": 35,
+              "sqft": 350,
+              "sqm": 32.52
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 34,
+              "y": 20,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 34,
+              "y": 28,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 4",
+              "type": "bath",
+              "x": 34,
+              "y": 36,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 34,
+              "y": 44,
+              "w": 6,
+              "h": 11,
+              "sqft": 66,
+              "sqm": 6.13
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 13,
+            "h": 5,
+            "sqft": 65
+          },
+          "carpetSqFt": 2200,
+          "carpetSqM": 204.39,
+          "envelopeSqFt": 2200,
+          "saleableSqFt": 2200,
+          "superBuiltUpSqFt": 2750,
+          "superBuiltUpSqM": 255.48,
+          "balconySqFt": 65,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "carpetSqFtPerUnit": 2200,
+        "totalCarpetSqFt": 2200,
+        "followsPlan": true
       },
       {
         "id": "plot-6",
         "kind": "bungalow",
+        "bhk": "4 BHK",
         "center": {
           "x": 76,
           "z": 51
@@ -6797,11 +8426,177 @@
             "x": 67,
             "z": 60
           }
-        ]
+        ],
+        "unitPlan": {
+          "bhk": "4 BHK",
+          "bedrooms": 4,
+          "baths": 4,
+          "unitBoxFt": {
+            "w": 40,
+            "d": 55
+          },
+          "unitBoxM": {
+            "w": 12.19,
+            "d": 16.76
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 22,
+              "h": 20,
+              "sqft": 440,
+              "sqm": 40.88
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 22,
+              "y": 0,
+              "w": 11,
+              "h": 14,
+              "sqft": 154,
+              "sqm": 14.31
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 22,
+              "y": 14,
+              "w": 11,
+              "h": 6,
+              "sqft": 66,
+              "sqm": 6.13
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 33,
+              "y": 0,
+              "w": 7,
+              "h": 8,
+              "sqft": 56,
+              "sqm": 5.2
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 33,
+              "y": 8,
+              "w": 7,
+              "h": 12,
+              "sqft": 84,
+              "sqm": 7.8
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 8,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 16,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 4",
+              "type": "bedroom",
+              "x": 24,
+              "y": 20,
+              "w": 10,
+              "h": 35,
+              "sqft": 350,
+              "sqm": 32.52
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 34,
+              "y": 20,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 34,
+              "y": 28,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 4",
+              "type": "bath",
+              "x": 34,
+              "y": 36,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 34,
+              "y": 44,
+              "w": 6,
+              "h": 11,
+              "sqft": 66,
+              "sqm": 6.13
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 13,
+            "h": 5,
+            "sqft": 65
+          },
+          "carpetSqFt": 2200,
+          "carpetSqM": 204.39,
+          "envelopeSqFt": 2200,
+          "saleableSqFt": 2200,
+          "superBuiltUpSqFt": 2750,
+          "superBuiltUpSqM": 255.48,
+          "balconySqFt": 65,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "carpetSqFtPerUnit": 2200,
+        "totalCarpetSqFt": 2200,
+        "followsPlan": true
       },
       {
         "id": "plot-7",
         "kind": "bungalow",
+        "bhk": "4 BHK",
         "center": {
           "x": 98,
           "z": 51
@@ -6833,11 +8628,177 @@
             "x": 89,
             "z": 60
           }
-        ]
+        ],
+        "unitPlan": {
+          "bhk": "4 BHK",
+          "bedrooms": 4,
+          "baths": 4,
+          "unitBoxFt": {
+            "w": 40,
+            "d": 55
+          },
+          "unitBoxM": {
+            "w": 12.19,
+            "d": 16.76
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 22,
+              "h": 20,
+              "sqft": 440,
+              "sqm": 40.88
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 22,
+              "y": 0,
+              "w": 11,
+              "h": 14,
+              "sqft": 154,
+              "sqm": 14.31
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 22,
+              "y": 14,
+              "w": 11,
+              "h": 6,
+              "sqft": 66,
+              "sqm": 6.13
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 33,
+              "y": 0,
+              "w": 7,
+              "h": 8,
+              "sqft": 56,
+              "sqm": 5.2
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 33,
+              "y": 8,
+              "w": 7,
+              "h": 12,
+              "sqft": 84,
+              "sqm": 7.8
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 8,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 16,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 4",
+              "type": "bedroom",
+              "x": 24,
+              "y": 20,
+              "w": 10,
+              "h": 35,
+              "sqft": 350,
+              "sqm": 32.52
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 34,
+              "y": 20,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 34,
+              "y": 28,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 4",
+              "type": "bath",
+              "x": 34,
+              "y": 36,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 34,
+              "y": 44,
+              "w": 6,
+              "h": 11,
+              "sqft": 66,
+              "sqm": 6.13
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 13,
+            "h": 5,
+            "sqft": 65
+          },
+          "carpetSqFt": 2200,
+          "carpetSqM": 204.39,
+          "envelopeSqFt": 2200,
+          "saleableSqFt": 2200,
+          "superBuiltUpSqFt": 2750,
+          "superBuiltUpSqM": 255.48,
+          "balconySqFt": 65,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "carpetSqFtPerUnit": 2200,
+        "totalCarpetSqFt": 2200,
+        "followsPlan": true
       },
       {
         "id": "plot-8",
         "kind": "bungalow",
+        "bhk": "4 BHK",
         "center": {
           "x": 120,
           "z": 51
@@ -6869,11 +8830,177 @@
             "x": 111,
             "z": 60
           }
-        ]
+        ],
+        "unitPlan": {
+          "bhk": "4 BHK",
+          "bedrooms": 4,
+          "baths": 4,
+          "unitBoxFt": {
+            "w": 40,
+            "d": 55
+          },
+          "unitBoxM": {
+            "w": 12.19,
+            "d": 16.76
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 22,
+              "h": 20,
+              "sqft": 440,
+              "sqm": 40.88
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 22,
+              "y": 0,
+              "w": 11,
+              "h": 14,
+              "sqft": 154,
+              "sqm": 14.31
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 22,
+              "y": 14,
+              "w": 11,
+              "h": 6,
+              "sqft": 66,
+              "sqm": 6.13
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 33,
+              "y": 0,
+              "w": 7,
+              "h": 8,
+              "sqft": 56,
+              "sqm": 5.2
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 33,
+              "y": 8,
+              "w": 7,
+              "h": 12,
+              "sqft": 84,
+              "sqm": 7.8
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 8,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 16,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 4",
+              "type": "bedroom",
+              "x": 24,
+              "y": 20,
+              "w": 10,
+              "h": 35,
+              "sqft": 350,
+              "sqm": 32.52
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 34,
+              "y": 20,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 34,
+              "y": 28,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 4",
+              "type": "bath",
+              "x": 34,
+              "y": 36,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 34,
+              "y": 44,
+              "w": 6,
+              "h": 11,
+              "sqft": 66,
+              "sqm": 6.13
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 13,
+            "h": 5,
+            "sqft": 65
+          },
+          "carpetSqFt": 2200,
+          "carpetSqM": 204.39,
+          "envelopeSqFt": 2200,
+          "saleableSqFt": 2200,
+          "superBuiltUpSqFt": 2750,
+          "superBuiltUpSqM": 255.48,
+          "balconySqFt": 65,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "carpetSqFtPerUnit": 2200,
+        "totalCarpetSqFt": 2200,
+        "followsPlan": true
       },
       {
         "id": "plot-9",
         "kind": "bungalow",
+        "bhk": "4 BHK",
         "center": {
           "x": 54,
           "z": 73
@@ -6905,11 +9032,177 @@
             "x": 45,
             "z": 82
           }
-        ]
+        ],
+        "unitPlan": {
+          "bhk": "4 BHK",
+          "bedrooms": 4,
+          "baths": 4,
+          "unitBoxFt": {
+            "w": 40,
+            "d": 55
+          },
+          "unitBoxM": {
+            "w": 12.19,
+            "d": 16.76
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 22,
+              "h": 20,
+              "sqft": 440,
+              "sqm": 40.88
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 22,
+              "y": 0,
+              "w": 11,
+              "h": 14,
+              "sqft": 154,
+              "sqm": 14.31
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 22,
+              "y": 14,
+              "w": 11,
+              "h": 6,
+              "sqft": 66,
+              "sqm": 6.13
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 33,
+              "y": 0,
+              "w": 7,
+              "h": 8,
+              "sqft": 56,
+              "sqm": 5.2
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 33,
+              "y": 8,
+              "w": 7,
+              "h": 12,
+              "sqft": 84,
+              "sqm": 7.8
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 8,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 16,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 4",
+              "type": "bedroom",
+              "x": 24,
+              "y": 20,
+              "w": 10,
+              "h": 35,
+              "sqft": 350,
+              "sqm": 32.52
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 34,
+              "y": 20,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 34,
+              "y": 28,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 4",
+              "type": "bath",
+              "x": 34,
+              "y": 36,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 34,
+              "y": 44,
+              "w": 6,
+              "h": 11,
+              "sqft": 66,
+              "sqm": 6.13
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 13,
+            "h": 5,
+            "sqft": 65
+          },
+          "carpetSqFt": 2200,
+          "carpetSqM": 204.39,
+          "envelopeSqFt": 2200,
+          "saleableSqFt": 2200,
+          "superBuiltUpSqFt": 2750,
+          "superBuiltUpSqM": 255.48,
+          "balconySqFt": 65,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "carpetSqFtPerUnit": 2200,
+        "totalCarpetSqFt": 2200,
+        "followsPlan": true
       },
       {
         "id": "plot-10",
         "kind": "bungalow",
+        "bhk": "4 BHK",
         "center": {
           "x": 76,
           "z": 73
@@ -6941,11 +9234,177 @@
             "x": 67,
             "z": 82
           }
-        ]
+        ],
+        "unitPlan": {
+          "bhk": "4 BHK",
+          "bedrooms": 4,
+          "baths": 4,
+          "unitBoxFt": {
+            "w": 40,
+            "d": 55
+          },
+          "unitBoxM": {
+            "w": 12.19,
+            "d": 16.76
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 22,
+              "h": 20,
+              "sqft": 440,
+              "sqm": 40.88
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 22,
+              "y": 0,
+              "w": 11,
+              "h": 14,
+              "sqft": 154,
+              "sqm": 14.31
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 22,
+              "y": 14,
+              "w": 11,
+              "h": 6,
+              "sqft": 66,
+              "sqm": 6.13
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 33,
+              "y": 0,
+              "w": 7,
+              "h": 8,
+              "sqft": 56,
+              "sqm": 5.2
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 33,
+              "y": 8,
+              "w": 7,
+              "h": 12,
+              "sqft": 84,
+              "sqm": 7.8
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 8,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 16,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 4",
+              "type": "bedroom",
+              "x": 24,
+              "y": 20,
+              "w": 10,
+              "h": 35,
+              "sqft": 350,
+              "sqm": 32.52
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 34,
+              "y": 20,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 34,
+              "y": 28,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 4",
+              "type": "bath",
+              "x": 34,
+              "y": 36,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 34,
+              "y": 44,
+              "w": 6,
+              "h": 11,
+              "sqft": 66,
+              "sqm": 6.13
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 13,
+            "h": 5,
+            "sqft": 65
+          },
+          "carpetSqFt": 2200,
+          "carpetSqM": 204.39,
+          "envelopeSqFt": 2200,
+          "saleableSqFt": 2200,
+          "superBuiltUpSqFt": 2750,
+          "superBuiltUpSqM": 255.48,
+          "balconySqFt": 65,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "carpetSqFtPerUnit": 2200,
+        "totalCarpetSqFt": 2200,
+        "followsPlan": true
       },
       {
         "id": "plot-11",
         "kind": "bungalow",
+        "bhk": "4 BHK",
         "center": {
           "x": 98,
           "z": 73
@@ -6977,11 +9436,177 @@
             "x": 89,
             "z": 82
           }
-        ]
+        ],
+        "unitPlan": {
+          "bhk": "4 BHK",
+          "bedrooms": 4,
+          "baths": 4,
+          "unitBoxFt": {
+            "w": 40,
+            "d": 55
+          },
+          "unitBoxM": {
+            "w": 12.19,
+            "d": 16.76
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 22,
+              "h": 20,
+              "sqft": 440,
+              "sqm": 40.88
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 22,
+              "y": 0,
+              "w": 11,
+              "h": 14,
+              "sqft": 154,
+              "sqm": 14.31
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 22,
+              "y": 14,
+              "w": 11,
+              "h": 6,
+              "sqft": 66,
+              "sqm": 6.13
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 33,
+              "y": 0,
+              "w": 7,
+              "h": 8,
+              "sqft": 56,
+              "sqm": 5.2
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 33,
+              "y": 8,
+              "w": 7,
+              "h": 12,
+              "sqft": 84,
+              "sqm": 7.8
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 8,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 16,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 4",
+              "type": "bedroom",
+              "x": 24,
+              "y": 20,
+              "w": 10,
+              "h": 35,
+              "sqft": 350,
+              "sqm": 32.52
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 34,
+              "y": 20,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 34,
+              "y": 28,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 4",
+              "type": "bath",
+              "x": 34,
+              "y": 36,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 34,
+              "y": 44,
+              "w": 6,
+              "h": 11,
+              "sqft": 66,
+              "sqm": 6.13
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 13,
+            "h": 5,
+            "sqft": 65
+          },
+          "carpetSqFt": 2200,
+          "carpetSqM": 204.39,
+          "envelopeSqFt": 2200,
+          "saleableSqFt": 2200,
+          "superBuiltUpSqFt": 2750,
+          "superBuiltUpSqM": 255.48,
+          "balconySqFt": 65,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "carpetSqFtPerUnit": 2200,
+        "totalCarpetSqFt": 2200,
+        "followsPlan": true
       },
       {
         "id": "plot-12",
         "kind": "bungalow",
+        "bhk": "4 BHK",
         "center": {
           "x": 120,
           "z": 73
@@ -7013,11 +9638,178 @@
             "x": 111,
             "z": 82
           }
-        ]
+        ],
+        "unitPlan": {
+          "bhk": "4 BHK",
+          "bedrooms": 4,
+          "baths": 4,
+          "unitBoxFt": {
+            "w": 40,
+            "d": 55
+          },
+          "unitBoxM": {
+            "w": 12.19,
+            "d": 16.76
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 22,
+              "h": 20,
+              "sqft": 440,
+              "sqm": 40.88
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 22,
+              "y": 0,
+              "w": 11,
+              "h": 14,
+              "sqft": 154,
+              "sqm": 14.31
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 22,
+              "y": 14,
+              "w": 11,
+              "h": 6,
+              "sqft": 66,
+              "sqm": 6.13
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 33,
+              "y": 0,
+              "w": 7,
+              "h": 8,
+              "sqft": 56,
+              "sqm": 5.2
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 33,
+              "y": 8,
+              "w": 7,
+              "h": 12,
+              "sqft": 84,
+              "sqm": 7.8
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 8,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 16,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 4",
+              "type": "bedroom",
+              "x": 24,
+              "y": 20,
+              "w": 10,
+              "h": 35,
+              "sqft": 350,
+              "sqm": 32.52
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 34,
+              "y": 20,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 34,
+              "y": 28,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 4",
+              "type": "bath",
+              "x": 34,
+              "y": 36,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 34,
+              "y": 44,
+              "w": 6,
+              "h": 11,
+              "sqft": 66,
+              "sqm": 6.13
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 13,
+            "h": 5,
+            "sqft": 65
+          },
+          "carpetSqFt": 2200,
+          "carpetSqM": 204.39,
+          "envelopeSqFt": 2200,
+          "saleableSqFt": 2200,
+          "superBuiltUpSqFt": 2750,
+          "superBuiltUpSqM": 255.48,
+          "balconySqFt": 65,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "carpetSqFtPerUnit": 2200,
+        "totalCarpetSqFt": 2200,
+        "followsPlan": true
       }
     ],
-    "source": "generated-massing",
-    "honesty": "Illustrative massing; not surveyed. Unit mix/areas indicative unless extracted from an official brochure."
+    "source": "plan-driven-massing",
+    "followsPlan": true,
+    "honesty": "Geometry derived from accurate unit plans; not surveyed. Unit mix/sqft verified internally vs plan; not official brochure unless extracted.",
+    "floorHeight": 3
   },
   "existingContext": [
     {
@@ -9774,6 +12566,12 @@
   "amenities": {
     "list": [
       {
+        "name": "Retail",
+        "sources": [
+          "brochure"
+        ]
+      },
+      {
         "name": "Clubhouse",
         "sources": [
           "default-kind"
@@ -9883,12 +12681,21 @@
     ],
     "placements": [
       {
+        "name": "Retail",
+        "sources": [
+          "brochure"
+        ],
+        "x": 70,
+        "z": 0,
+        "osm": false
+      },
+      {
         "name": "Clubhouse",
         "sources": [
           "default-kind"
         ],
-        "x": 70,
-        "z": 0,
+        "x": 77.6,
+        "z": 32.1,
         "osm": false
       },
       {
@@ -9896,8 +12703,8 @@
         "sources": [
           "default-kind"
         ],
-        "x": 76.7,
-        "z": 34.2,
+        "x": 69.3,
+        "z": 69.3,
         "osm": false
       },
       {
@@ -9905,8 +12712,8 @@
         "sources": [
           "default-kind"
         ],
-        "x": 65.6,
-        "z": 72.8,
+        "x": 26.8,
+        "z": 64.7,
         "osm": false
       },
       {
@@ -9914,8 +12721,8 @@
         "sources": [
           "default-kind"
         ],
-        "x": 21.6,
-        "z": 66.6,
+        "x": 0,
+        "z": 84,
         "osm": false
       },
       {
@@ -9923,8 +12730,8 @@
         "sources": [
           "default-kind"
         ],
-        "x": -8.8,
-        "z": 83.5,
+        "x": -37.5,
+        "z": 90.5,
         "osm": false
       },
       {
@@ -9932,8 +12739,8 @@
         "sources": [
           "default-kind"
         ],
-        "x": -49,
-        "z": 84.9,
+        "x": -49.5,
+        "z": 49.5,
         "osm": false
       },
       {
@@ -9941,8 +12748,8 @@
         "sources": [
           "default-kind"
         ],
-        "x": -56.6,
-        "z": 41.1,
+        "x": -77.6,
+        "z": 32.1,
         "osm": false
       },
       {
@@ -9950,8 +12757,8 @@
         "sources": [
           "default-kind"
         ],
-        "x": -82.2,
-        "z": 17.5,
+        "x": -98,
+        "z": 0,
         "osm": false
       },
       {
@@ -9959,8 +12766,8 @@
         "sources": [
           "default-kind"
         ],
-        "x": -95.9,
-        "z": -20.4,
+        "x": -64.7,
+        "z": -26.8,
         "osm": false
       },
       {
@@ -9968,8 +12775,8 @@
         "sources": [
           "default-kind"
         ],
-        "x": -56.6,
-        "z": -41.1,
+        "x": -59.4,
+        "z": -59.4,
         "osm": false
       },
       {
@@ -9977,8 +12784,8 @@
         "sources": [
           "default-kind"
         ],
-        "x": -42,
-        "z": -72.7,
+        "x": -37.5,
+        "z": -90.5,
         "osm": false
       },
       {
@@ -9986,8 +12793,8 @@
         "sources": [
           "default-kind"
         ],
-        "x": -10.2,
-        "z": -97.5,
+        "x": 0,
+        "z": -70,
         "osm": false
       },
       {
@@ -11026,27 +13833,54 @@
     "honesty": "Physically-inspired presets; not measured meteorology. Real-time weather not fetched."
   },
   "brochure": {
-    "status": "none-found",
-    "candidates": [],
-    "downloaded": [],
-    "note": "No official brochure PDF could be retrieved automatically. A generated brochure is produced from verified + recalled data. Drop a real PDF into data/brochures/<id>/ and re-run to override."
+    "status": "official-pdf-found",
+    "candidates": [
+      "https://cdn.openai.com/chatgpt/chatgpt-feedback-contest.pdf"
+    ],
+    "downloaded": [
+      {
+        "url": "https://cdn.openai.com/chatgpt/chatgpt-feedback-contest.pdf",
+        "file": "/Users/aditya/Documents/Default Project//data/brochures/rustomjee-vanaha/chatgpt-feedback-contest.pdf"
+      }
+    ],
+    "note": "Official brochure PDF downloaded; verify it matches this exact project."
   },
   "extraction": {
     "siteId": "rustomjee-vanaha",
-    "hasOfficialBrochure": false,
-    "sources": [],
-    "numPages": 0,
+    "hasOfficialBrochure": true,
+    "sources": [
+      "/Users/aditya/Documents/Default Project//data/brochures/rustomjee-vanaha/chatgpt-feedback-contest.pdf"
+    ],
+    "numPages": 4,
     "embeddedImageCount": 0,
-    "rawTextExcerpt": "",
-    "amenities": [],
+    "rawTextExcerpt": "\n\nChatGPT Feedback Contest: O ffi cial Rules  NO PURCHASE IS NECESSARY TO PARTICIPATE OR WIN. YOUR ENTRY INTO THE CONTEST  CONSTITUTES ACCEPTANCE OF THESE OFFICIAL RULES. VOID IN BRAZIL, ITALY, THE REPUBLIC  OF NORTH MACEDONIA, BULGARIA, BOSNIA & HERZEGOVINA, SRPSKA REPUBLIC, VIETNAM,  QUEBEC, AND WHERE RESTRICTED OR PROHIBITED.  CONTEST DETAILS  ●   Enter for a chance to win $500 in OpenAI API credits by submitting feedback on problematic  outputs through the ChatGPT feedback form as described below.  ●   Entry Period: 8:00 a.m. PST November 30, 2022 until 11:59 p.m. PST on December 31, 2022.  ●   Judging Period: 12:00 a.m. PST on January 1, 2023 until 11:59 p.m. on January 31, 2023  ●   Judging Criteria:  ○   Feedback that allows OpenAI to better understand risks or harms that could occur in  real-world, non-adversarial conditions (33%)  ○   Feedback that is novel (i.e., raises new risks, presents ideas for new mitigations, or  updates our understanding on the likelihood of di ff erent risks), and/or helps OpenAI gain  a better understanding of the system than we had before (33%)  ○   Feedback that utilizes the free form to point toward new or novel ways OpenAI can bring  in feedback from a larger set of stakeholders (33%)  ●   Winners will be announced approximately 15 days after selection.  OFFICIAL RULES  THESE OFFICIAL RULES CONTAINS AN ARBITRATION AGREEMENT AND CLASS ACTION WAIVER  (SEE SECTION 13 BELOW), WHICH WILL, WITH LIMITED EXCEPTIONS, REQUIRE YOU TO SUBMIT  CLAIMS YOU HAVE AGAINST OPENAI TO BINDING AND FINAL ARBITRATION. YOU WILL ONLY BE  PERMITTED TO PURSUE CLAIMS AGAINST OPENAI YOUR OWN BEHALF, NOT AS A PLAINTIFF OR  CLASS MEMBER IN ANY CLASS OR REPRESENTATIVE ACTION.  By participating you agree to be bound by these O ffi cial Rules:  1.   ELIGIBILITY . To be eligible to participate in the ChatGPT Feedback Contest (“Contest”), you  must be: (i) at least 18 years of age and above the age of majority in your state or country of residence,  and (ii) a registered user of ChatGPT. Legal residents of Brazil, Italy, Macedonia, Bulgaria, Bosnia &  Herzegovina, Srpska Republic, Vietnam, Quebec, and any other country where this Contest is prohibited  are not eligible. Employees, representatives, o ffi cers, and directors of OpenAI L.L.C., its a ffi liates,  subsidiaries, agents, judges, and advertising and promotion agencies (collectively, the “OpenAI  Entities”), as well as immediate family (spouse, parents, siblings, and children) and household members  are not eligible.  2.   SPONSOR . OpenAI L.L.C., 3180 18th Street, San Francisco, CA 94110 is the sponsor of this  Contest (“OpenAI,” “we,” “our” or “us”).\n3.   TERM . Entries will be accepted from 8:00 a.m. PST November 30, 2022 until 11:59 p.m. PST on  December 31, 2022 (“Entry Period”). Submissions that arrive after the end of the Entry Period will not be  considered. OpenAI’s computer is the o ffi cial time keeping device for this Contest.  4.   HOW TO PARTICIPATE . NO PURCHASE IS NECESSARY TO PARTICIPATE OR WIN. To enter,  during the Entry Period you must submit feedback through the ChatGPT feedback form (“Submission”).  Feedback should be based on problematic outputs generated from the ChatGPT interface, such as  harmful or untruthful outputs, as described in the blog post announcing this Contest. See criteria in  Section 9 as well.  5.   SUBMISSION .   LIMIT: 1 PRIZE PER PARTICIPANT.   You can submit as many Submissions as  you want for the chance to win a Prize (de fi ned below), but you may only win one prize. If a dispute  arises regarding the identity of an entrant, the proper entrant will be the owner of the email address  associated with the account used for the Submission. We are not responsible for late, erroneous,  misdirected or incomplete entries, or for any computer-related, online, telephonic, or technical  malfunctions that may occur. Entries will be considered void if they are in whole or in part illegible,  incomplete, damaged, irregular, altered,",
+    "amenities": [
+      "retail"
+    ],
     "unitTypes": [],
     "numbers": {
       "areaSqFt": [],
       "areaSqM": [],
       "floors": [],
-      "priceMentions": []
+      "priceMentions": [
+        {
+          "raw": "rs, "
+        },
+        {
+          "raw": "rs, "
+        },
+        {
+          "raw": "rs, "
+        },
+        {
+          "raw": "rs, "
+        },
+        {
+          "raw": "rs, "
+        }
+      ]
     },
-    "honesty": "No official brochure parsed. Amenities/building data are recalled + generated; verify against an official brochure."
+    "honesty": "Extracted from downloaded brochure PDF(s). Verify accuracy against the original."
   },
   "territoryMeta": {
     "counts": {

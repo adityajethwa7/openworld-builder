@@ -48,9 +48,9 @@
     "osmId": 732208270
   },
   "buildings": {
-    "blocks": 3,
+    "blocks": 4,
     "bungalows": 0,
-    "totalUnitsApprox": 140
+    "totalUnitsApprox": 96
   },
   "unitMix": [
     "2 BHK",

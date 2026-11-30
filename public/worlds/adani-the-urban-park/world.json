@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-30T11:20:03.452Z",
+  "generatedAt": "2026-11-30T11:34:15.007Z",
   "site": {
     "id": "adani-the-urban-park",
     "name": "Adani The Urban Park",
@@ -8941,83 +8941,883 @@
         "name": "Adani The Urban Park Block A",
         "kind": "tenement-tower",
         "center": {
-          "x": -52,
-          "z": -52
+          "x": -50,
+          "z": -50
         },
         "footprint": {
-          "w": 46,
-          "d": 46
+          "w": 18.76,
+          "d": 13.57
         },
         "floors": 11,
         "floorHeight": 3,
         "heightM": 33,
-        "unitsPerFloor": 4,
-        "totalUnits": 44,
+        "unitsPerFloor": 2,
+        "totalUnits": 22,
         "facade": "concrete",
         "roof": "flat-parapet",
+        "bhk": "2 BHK",
+        "bedroomsPerUnit": 2,
+        "bathsPerUnit": 2,
+        "unitPlan": {
+          "bhk": "2 BHK",
+          "bedrooms": 2,
+          "baths": 2,
+          "unitBoxFt": {
+            "w": 28,
+            "d": 36
+          },
+          "unitBoxM": {
+            "w": 8.53,
+            "d": 10.97
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 15,
+              "h": 13,
+              "sqft": 195,
+              "sqm": 18.12
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 15,
+              "y": 0,
+              "w": 8,
+              "h": 9,
+              "sqft": 72,
+              "sqm": 6.69
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 15,
+              "y": 9,
+              "w": 8,
+              "h": 4,
+              "sqft": 32,
+              "sqm": 2.97
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 23,
+              "y": 0,
+              "w": 5,
+              "h": 8,
+              "sqft": 40,
+              "sqm": 3.72
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 23,
+              "y": 8,
+              "w": 5,
+              "h": 5,
+              "sqft": 25,
+              "sqm": 2.32
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 13,
+              "w": 11,
+              "h": 23,
+              "sqft": 253,
+              "sqm": 23.5
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 11,
+              "y": 13,
+              "w": 12,
+              "h": 23,
+              "sqft": 276,
+              "sqm": 25.64
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 23,
+              "y": 13,
+              "w": 5,
+              "h": 8,
+              "sqft": 40,
+              "sqm": 3.72
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 23,
+              "y": 21,
+              "w": 5,
+              "h": 15,
+              "sqft": 75,
+              "sqm": 6.97
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 9,
+            "h": 5,
+            "sqft": 45
+          },
+          "carpetSqFt": 1008,
+          "carpetSqM": 93.65,
+          "envelopeSqFt": 1008,
+          "saleableSqFt": 1008,
+          "superBuiltUpSqFt": 1260,
+          "superBuiltUpSqM": 117.06,
+          "balconySqFt": 45,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "unitsOnFloor": [
+          {
+            "unitId": "F-01",
+            "bhk": "2 BHK",
+            "carpetSqFt": 1008,
+            "carpetSqM": 93.65,
+            "superBuiltUpSqFt": 1260,
+            "offsetX": -8.63,
+            "offsetZ": 0,
+            "facing": "north",
+            "unitBoxM": {
+              "w": 8.53,
+              "d": 10.97
+            }
+          },
+          {
+            "unitId": "F-02",
+            "bhk": "2 BHK",
+            "carpetSqFt": 1008,
+            "carpetSqM": 93.65,
+            "superBuiltUpSqFt": 1260,
+            "offsetX": 0.1,
+            "offsetZ": 0,
+            "facing": "south",
+            "unitBoxM": {
+              "w": 8.53,
+              "d": 10.97
+            }
+          }
+        ],
+        "sampleUnit": {
+          "unitId": "F-01",
+          "bhk": "2 BHK",
+          "carpetSqFt": 1008,
+          "carpetSqM": 93.65,
+          "superBuiltUpSqFt": 1260,
+          "offsetX": -8.63,
+          "offsetZ": 0,
+          "facing": "north",
+          "unitBoxM": {
+            "w": 8.53,
+            "d": 10.97
+          }
+        },
+        "carpetSqFtPerUnit": 1008,
+        "carpetSqMPerUnit": 93.65,
+        "superBuiltUpSqFtPerUnit": 1260,
+        "totalCarpetSqFt": 22176,
+        "totalCarpetSqM": 2060,
         "unitMix": [
-          "2 BHK",
-          "3 BHK",
-          "3 BHK",
-          "4 BHK"
-        ]
+          "2 BHK"
+        ],
+        "followsPlan": true,
+        "planVerified": true
       },
       {
         "id": "block-2",
         "name": "Adani The Urban Park Block B",
         "kind": "tenement-tower",
         "center": {
-          "x": 20,
-          "z": -52
+          "x": 8,
+          "z": -50
         },
         "footprint": {
-          "w": 46,
-          "d": 46
+          "w": 21.82,
+          "d": 16.32
         },
         "floors": 12,
         "floorHeight": 3,
         "heightM": 36,
-        "unitsPerFloor": 4,
-        "totalUnits": 48,
+        "unitsPerFloor": 2,
+        "totalUnits": 24,
         "facade": "brick",
         "roof": "flat-parapet",
+        "bhk": "3 BHK",
+        "bedroomsPerUnit": 3,
+        "bathsPerUnit": 3,
+        "unitPlan": {
+          "bhk": "3 BHK",
+          "bedrooms": 3,
+          "baths": 3,
+          "unitBoxFt": {
+            "w": 33,
+            "d": 45
+          },
+          "unitBoxM": {
+            "w": 10.06,
+            "d": 13.72
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 18,
+              "h": 16,
+              "sqft": 288,
+              "sqm": 26.76
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 18,
+              "y": 0,
+              "w": 9,
+              "h": 12,
+              "sqft": 108,
+              "sqm": 10.03
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 18,
+              "y": 12,
+              "w": 9,
+              "h": 4,
+              "sqft": 36,
+              "sqm": 3.34
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 27,
+              "y": 0,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 27,
+              "y": 8,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 16,
+              "w": 9,
+              "h": 29,
+              "sqft": 261,
+              "sqm": 24.25
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 9,
+              "y": 16,
+              "w": 9,
+              "h": 29,
+              "sqft": 261,
+              "sqm": 24.25
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 18,
+              "y": 16,
+              "w": 10,
+              "h": 29,
+              "sqft": 290,
+              "sqm": 26.94
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 28,
+              "y": 16,
+              "w": 5,
+              "h": 8,
+              "sqft": 40,
+              "sqm": 3.72
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 28,
+              "y": 24,
+              "w": 5,
+              "h": 8,
+              "sqft": 40,
+              "sqm": 3.72
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 28,
+              "y": 32,
+              "w": 5,
+              "h": 13,
+              "sqft": 65,
+              "sqm": 6.04
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 11,
+            "h": 5,
+            "sqft": 55
+          },
+          "carpetSqFt": 1485,
+          "carpetSqM": 137.96,
+          "envelopeSqFt": 1485,
+          "saleableSqFt": 1485,
+          "superBuiltUpSqFt": 1856.3,
+          "superBuiltUpSqM": 172.45,
+          "balconySqFt": 55,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "unitsOnFloor": [
+          {
+            "unitId": "F-01",
+            "bhk": "3 BHK",
+            "carpetSqFt": 1485,
+            "carpetSqM": 137.96,
+            "superBuiltUpSqFt": 1856.3,
+            "offsetX": -10.16,
+            "offsetZ": 0,
+            "facing": "north",
+            "unitBoxM": {
+              "w": 10.06,
+              "d": 13.72
+            }
+          },
+          {
+            "unitId": "F-02",
+            "bhk": "3 BHK",
+            "carpetSqFt": 1485,
+            "carpetSqM": 137.96,
+            "superBuiltUpSqFt": 1856.3,
+            "offsetX": 0.1,
+            "offsetZ": 0,
+            "facing": "south",
+            "unitBoxM": {
+              "w": 10.06,
+              "d": 13.72
+            }
+          }
+        ],
+        "sampleUnit": {
+          "unitId": "F-01",
+          "bhk": "3 BHK",
+          "carpetSqFt": 1485,
+          "carpetSqM": 137.96,
+          "superBuiltUpSqFt": 1856.3,
+          "offsetX": -10.16,
+          "offsetZ": 0,
+          "facing": "north",
+          "unitBoxM": {
+            "w": 10.06,
+            "d": 13.72
+          }
+        },
+        "carpetSqFtPerUnit": 1485,
+        "carpetSqMPerUnit": 137.96,
+        "superBuiltUpSqFtPerUnit": 1856.3,
+        "totalCarpetSqFt": 35640,
+        "totalCarpetSqM": 3311,
         "unitMix": [
-          "2 BHK",
-          "3 BHK",
-          "3 BHK",
-          "4 BHK"
-        ]
+          "3 BHK"
+        ],
+        "followsPlan": true,
+        "planVerified": true
       },
       {
         "id": "block-3",
         "name": "Adani The Urban Park Block C",
         "kind": "tenement-tower",
         "center": {
-          "x": -52,
-          "z": 20
+          "x": -50,
+          "z": 8
         },
         "footprint": {
-          "w": 46,
-          "d": 46
+          "w": 21.82,
+          "d": 16.32
         },
         "floors": 12,
         "floorHeight": 3,
         "heightM": 36,
-        "unitsPerFloor": 4,
-        "totalUnits": 48,
+        "unitsPerFloor": 2,
+        "totalUnits": 24,
         "facade": "stone",
         "roof": "flat-parapet",
+        "bhk": "3 BHK",
+        "bedroomsPerUnit": 3,
+        "bathsPerUnit": 3,
+        "unitPlan": {
+          "bhk": "3 BHK",
+          "bedrooms": 3,
+          "baths": 3,
+          "unitBoxFt": {
+            "w": 33,
+            "d": 45
+          },
+          "unitBoxM": {
+            "w": 10.06,
+            "d": 13.72
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 18,
+              "h": 16,
+              "sqft": 288,
+              "sqm": 26.76
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 18,
+              "y": 0,
+              "w": 9,
+              "h": 12,
+              "sqft": 108,
+              "sqm": 10.03
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 18,
+              "y": 12,
+              "w": 9,
+              "h": 4,
+              "sqft": 36,
+              "sqm": 3.34
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 27,
+              "y": 0,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 27,
+              "y": 8,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 16,
+              "w": 9,
+              "h": 29,
+              "sqft": 261,
+              "sqm": 24.25
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 9,
+              "y": 16,
+              "w": 9,
+              "h": 29,
+              "sqft": 261,
+              "sqm": 24.25
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 18,
+              "y": 16,
+              "w": 10,
+              "h": 29,
+              "sqft": 290,
+              "sqm": 26.94
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 28,
+              "y": 16,
+              "w": 5,
+              "h": 8,
+              "sqft": 40,
+              "sqm": 3.72
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 28,
+              "y": 24,
+              "w": 5,
+              "h": 8,
+              "sqft": 40,
+              "sqm": 3.72
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 28,
+              "y": 32,
+              "w": 5,
+              "h": 13,
+              "sqft": 65,
+              "sqm": 6.04
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 11,
+            "h": 5,
+            "sqft": 55
+          },
+          "carpetSqFt": 1485,
+          "carpetSqM": 137.96,
+          "envelopeSqFt": 1485,
+          "saleableSqFt": 1485,
+          "superBuiltUpSqFt": 1856.3,
+          "superBuiltUpSqM": 172.45,
+          "balconySqFt": 55,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "unitsOnFloor": [
+          {
+            "unitId": "F-01",
+            "bhk": "3 BHK",
+            "carpetSqFt": 1485,
+            "carpetSqM": 137.96,
+            "superBuiltUpSqFt": 1856.3,
+            "offsetX": -10.16,
+            "offsetZ": 0,
+            "facing": "north",
+            "unitBoxM": {
+              "w": 10.06,
+              "d": 13.72
+            }
+          },
+          {
+            "unitId": "F-02",
+            "bhk": "3 BHK",
+            "carpetSqFt": 1485,
+            "carpetSqM": 137.96,
+            "superBuiltUpSqFt": 1856.3,
+            "offsetX": 0.1,
+            "offsetZ": 0,
+            "facing": "south",
+            "unitBoxM": {
+              "w": 10.06,
+              "d": 13.72
+            }
+          }
+        ],
+        "sampleUnit": {
+          "unitId": "F-01",
+          "bhk": "3 BHK",
+          "carpetSqFt": 1485,
+          "carpetSqM": 137.96,
+          "superBuiltUpSqFt": 1856.3,
+          "offsetX": -10.16,
+          "offsetZ": 0,
+          "facing": "north",
+          "unitBoxM": {
+            "w": 10.06,
+            "d": 13.72
+          }
+        },
+        "carpetSqFtPerUnit": 1485,
+        "carpetSqMPerUnit": 137.96,
+        "superBuiltUpSqFtPerUnit": 1856.3,
+        "totalCarpetSqFt": 35640,
+        "totalCarpetSqM": 3311,
         "unitMix": [
-          "2 BHK",
-          "3 BHK",
-          "3 BHK",
+          "3 BHK"
+        ],
+        "followsPlan": true,
+        "planVerified": true
+      },
+      {
+        "id": "block-4",
+        "name": "Adani The Urban Park Block D",
+        "kind": "tenement-tower",
+        "center": {
+          "x": 8,
+          "z": 8
+        },
+        "footprint": {
+          "w": 26.08,
+          "d": 19.36
+        },
+        "floors": 13,
+        "floorHeight": 3,
+        "heightM": 39,
+        "unitsPerFloor": 2,
+        "totalUnits": 26,
+        "facade": "composite",
+        "roof": "flat-parapet",
+        "bhk": "4 BHK",
+        "bedroomsPerUnit": 4,
+        "bathsPerUnit": 4,
+        "unitPlan": {
+          "bhk": "4 BHK",
+          "bedrooms": 4,
+          "baths": 4,
+          "unitBoxFt": {
+            "w": 40,
+            "d": 55
+          },
+          "unitBoxM": {
+            "w": 12.19,
+            "d": 16.76
+          },
+          "rooms": [
+            {
+              "name": "Living + Dining",
+              "type": "living",
+              "x": 0,
+              "y": 0,
+              "w": 22,
+              "h": 20,
+              "sqft": 440,
+              "sqm": 40.88
+            },
+            {
+              "name": "Kitchen",
+              "type": "kitchen",
+              "x": 22,
+              "y": 0,
+              "w": 11,
+              "h": 14,
+              "sqft": 154,
+              "sqm": 14.31
+            },
+            {
+              "name": "Utility",
+              "type": "utility",
+              "x": 22,
+              "y": 14,
+              "w": 11,
+              "h": 6,
+              "sqft": 66,
+              "sqm": 6.13
+            },
+            {
+              "name": "Bath",
+              "type": "bath",
+              "x": 33,
+              "y": 0,
+              "w": 7,
+              "h": 8,
+              "sqft": 56,
+              "sqm": 5.2
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 33,
+              "y": 8,
+              "w": 7,
+              "h": 12,
+              "sqft": 84,
+              "sqm": 7.8
+            },
+            {
+              "name": "Master Bedroom",
+              "type": "bedroom",
+              "x": 0,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 2",
+              "type": "bedroom",
+              "x": 8,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 3",
+              "type": "bedroom",
+              "x": 16,
+              "y": 20,
+              "w": 8,
+              "h": 35,
+              "sqft": 280,
+              "sqm": 26.01
+            },
+            {
+              "name": "Bedroom 4",
+              "type": "bedroom",
+              "x": 24,
+              "y": 20,
+              "w": 10,
+              "h": 35,
+              "sqft": 350,
+              "sqm": 32.52
+            },
+            {
+              "name": "Bath 2",
+              "type": "bath",
+              "x": 34,
+              "y": 20,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 3",
+              "type": "bath",
+              "x": 34,
+              "y": 28,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Bath 4",
+              "type": "bath",
+              "x": 34,
+              "y": 36,
+              "w": 6,
+              "h": 8,
+              "sqft": 48,
+              "sqm": 4.46
+            },
+            {
+              "name": "Circulation",
+              "type": "circulation",
+              "x": 34,
+              "y": 44,
+              "w": 6,
+              "h": 11,
+              "sqft": 66,
+              "sqm": 6.13
+            }
+          ],
+          "balcony": {
+            "name": "Balcony",
+            "type": "balcony",
+            "w": 13,
+            "h": 5,
+            "sqft": 65
+          },
+          "carpetSqFt": 2200,
+          "carpetSqM": 204.39,
+          "envelopeSqFt": 2200,
+          "saleableSqFt": 2200,
+          "superBuiltUpSqFt": 2750,
+          "superBuiltUpSqM": 255.48,
+          "balconySqFt": 65,
+          "planVerified": true,
+          "noOverlap": true,
+          "honesty": "Plan-conformant template; square footage = Σ room geometry, verified non-overlapping. Not measured survey; verify official plan."
+        },
+        "unitsOnFloor": [
+          {
+            "unitId": "F-01",
+            "bhk": "4 BHK",
+            "carpetSqFt": 2200,
+            "carpetSqM": 204.39,
+            "superBuiltUpSqFt": 2750,
+            "offsetX": -12.29,
+            "offsetZ": 0,
+            "facing": "north",
+            "unitBoxM": {
+              "w": 12.19,
+              "d": 16.76
+            }
+          },
+          {
+            "unitId": "F-02",
+            "bhk": "4 BHK",
+            "carpetSqFt": 2200,
+            "carpetSqM": 204.39,
+            "superBuiltUpSqFt": 2750,
+            "offsetX": 0.1,
+            "offsetZ": 0,
+            "facing": "south",
+            "unitBoxM": {
+              "w": 12.19,
+              "d": 16.76
+            }
+          }
+        ],
+        "sampleUnit": {
+          "unitId": "F-01",
+          "bhk": "4 BHK",
+          "carpetSqFt": 2200,
+          "carpetSqM": 204.39,
+          "superBuiltUpSqFt": 2750,
+          "offsetX": -12.29,
+          "offsetZ": 0,
+          "facing": "north",
+          "unitBoxM": {
+            "w": 12.19,
+            "d": 16.76
+          }
+        },
+        "carpetSqFtPerUnit": 2200,
+        "carpetSqMPerUnit": 204.39,
+        "superBuiltUpSqFtPerUnit": 2750,
+        "totalCarpetSqFt": 57200,
+        "totalCarpetSqM": 5314,
+        "unitMix": [
           "4 BHK"
-        ]
+        ],
+        "followsPlan": true,
+        "planVerified": true
       }
     ],
     "bungalows": [],
-    "source": "generated-massing",
-    "honesty": "Illustrative massing; not surveyed. Unit mix/areas indicative unless extracted from an official brochure."
+    "source": "plan-driven-massing",
+    "followsPlan": true,
+    "honesty": "Geometry derived from accurate unit plans; not surveyed. Unit mix/sqft verified internally vs plan; not official brochure unless extracted.",
+    "floorHeight": 3
   },
   "existingContext": [
     {

@@ -50,9 +50,9 @@
     "osmId": 454856460
   },
   "buildings": {
-    "blocks": 3,
+    "blocks": 4,
     "bungalows": 0,
-    "totalUnitsApprox": 140
+    "totalUnitsApprox": 96
   },
   "unitMix": [
     "2 BHK",

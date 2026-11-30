@@ -16,6 +16,9 @@
     <select id="timeSelect" title="Time of day"></select>
     <select id="weatherSelect" title="Weather"></select>
     <label class="chk"><input type="checkbox" id="autoCycle" /> auto day/night</label>
+    <label class="chk"><input type="checkbox" id="keyboardOnly" /> disable mouse (keyboard only)</label>
+    <button id="nightBtn" title="Force interior + street lights">💡 night lights</button>
+    <button id="completionBtn" title="Show finished building + unit grid">✨ completion view</button>
     <button id="enterBtn">Enter world (click)</button>
   </div>
 
@@ -23,7 +26,7 @@
     <div><b id="siteName">—</b></div>
     <div class="muted" id="siteMeta"></div>
     <hr/>
-    <div>Mode: <b id="mode">orbit</b> · <span id="moveHint">WASD move · mouse look · Shift sprint · Space up · Ctrl down · F fly · V vehicle · Esc release</span></div>
+    <div>Mode: <b id="mode">orbit</b> · <span id="moveHint">WASD move · mouse = view only · Shift sprint · Space jump · F fly · V vehicle · Esc release · click tower for detail</span></div>
     <hr/>
     <div class="coords" id="coords">x 0.00 · y 0.00 · z 0.00</div>
     <div class="coords" id="geocoords">lat — · lon — · h —</div>

@@ -50,9 +50,9 @@
     "osmId": 909570866
   },
   "buildings": {
-    "blocks": 3,
+    "blocks": 4,
     "bungalows": 12,
-    "totalUnitsApprox": 152
+    "totalUnitsApprox": 108
   },
   "unitMix": [
     "2 BHK",
@@ -60,6 +60,7 @@
     "4 BHK"
   ],
   "amenities": [
+    "Retail",
     "Clubhouse",
     "Swimming Pool",
     "Gymnasium",
@@ -76,6 +77,6 @@
     "College",
     "Hospital"
   ],
-  "officialBrochure": "none-found",
-  "extractionSummary": "No official brochure parsed. Amenities/building data are recalled + generated; verify against an official brochure."
+  "officialBrochure": "official-pdf-found",
+  "extractionSummary": "Extracted from downloaded brochure PDF(s). Verify accuracy against the original."
 }
